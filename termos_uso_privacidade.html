@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade | HABITA ENG</title>
+  <meta name="description" content="Política de Privacidade e informações sobre tratamento de dados." />
+
+  <!-- Google Fonts: Inter (Padrão moderno de UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS 3.x (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Configuração do Tema (M3 Style) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            // Paleta inspirada em M3 (Tons de Azul e Neutros)
+            primary: '#005AC1', 
+            onPrimary: '#FFFFFF',
+            secondary: '#575E71',
+            surface: '#FEF7FF', // Fundo levemente tintado
+            surfaceContainer: '#FFFFFF', // O "papel" do conteúdo
+            onSurface: '#1D1B20',
+            onSurfaceVariant: '#49454F',
+            outline: '#79747E',
+            primaryContainer: '#D8E2FF',
+            onPrimaryContainer: '#001A41',
+          },
+          boxShadow: {
+            'elevation-1': '0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15)',
+            'elevation-2': '0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 2px 6px 2px rgba(0, 0, 0, 0.15)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Suavização de fonte para melhor leitura */
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-onSurface selection:bg-primaryContainer selection:text-onPrimaryContainer pb-12">
+
+  <!-- Header Institucional Minimalista -->
+  <nav class="w-full bg-surfaceContainer border-b border-slate-200 sticky top-0 z-50">
+    <div class="mx-auto max-w-4xl px-6 h-16 flex items-center justify-between">
+      <span class="text-lg font-bold tracking-tight text-primary">HABITA ENG</span>
+      <a href="/" class="text-sm font-medium text-secondary hover:text-primary transition-colors">
+        Voltar ao site
+      </a>
+    </div>
+  </nav>
+
+  <main class="mx-auto max-w-4xl px-4 sm:px-6 mt-8 sm:mt-12">
+    
+    <!-- Cabeçalho da Página -->
+    <header class="mb-10 text-center sm:text-left">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 mb-6">
+        <span class="w-2 h-2 rounded-full bg-green-500"></span>
+        <span class="text-xs font-medium text-slate-600 uppercase tracking-wide">Vigente</span>
+      </div>
+      
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-onSurface mb-4">
+        Política de Privacidade
+      </h1>
+      
+      <p class="text-lg text-onSurfaceVariant leading-relaxed max-w-2xl">
+        A transparência é fundamental para nós. Aqui explicamos como a <span class="font-semibold text-onSurface">HABITA ENG</span> protege seus dados e respeita sua privacidade.
+      </p>
+      
+      <div class="mt-4 text-sm text-secondary flex flex-col sm:flex-row gap-2 sm:gap-6">
+        <span>Atualizado em: <span class="font-medium text-onSurface">29/01/2026</span></span>
+        <span class="hidden sm:inline">•</span>
+        <span>Tempo de leitura estimado: <span class="font-medium text-onSurface">5 min</span></span>
+      </div>
+    </header>
+
+    <!-- Surface Container (O "Papel" do Material Design) -->
+    <article class="bg-surfaceContainer rounded-[24px] shadow-elevation-1 border border-slate-100 overflow-hidden">
+      
+      <!-- Caixa de Contato em Destaque (Tonal Surface) -->
+      <div class="bg-primaryContainer/30 p-6 sm:p-8 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-sm font-bold text-primary uppercase tracking-wider mb-1">Dúvidas sobre dados?</h3>
+          <p class="text-sm text-onSurfaceVariant">Entre em contato direto com nosso time administrativo.</p>
+        </div>
+        <a href="mailto:administrativo@habitaeng.org" 
+           class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-primary text-white text-sm font-medium hover:bg-blue-700 transition-all shadow-sm hover:shadow-md active:scale-95">
+           Enviar E-mail
+        </a>
+      </div>
+
+      <!-- Conteúdo Principal -->
+      <div class="p-6 sm:p-10 space-y-12">
+        
+        <!-- Introdução -->
+        <section>
+          <p class="text-base text-onSurfaceVariant leading-7">
+            Esta política explica como <span class="font-semibold text-onSurface">HABITA ENG</span> coleta, usa e protege dados ao operar
+            <span class="font-semibold text-onSurface">o site de habitação</span> (“Moradia”), incluindo integrações com APIs oficiais quando aplicável.
+          </p>
+        </section>
+
+        <!-- Seção 1 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">1</span>
+            Quem somos
+          </h2>
+          <div class="pl-11 text-onSurfaceVariant leading-7">
+            <p>
+              Controlador dos dados: <span class="font-semibold text-onSurface">Habita Eng</span>.<br>
+              Endereço: <span class="font-semibold text-onSurface">Uberlândia/MG</span>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Seção 2 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">2</span>
+            Quais dados coletamos
+          </h2>
+          <ul class="pl-11 list-disc space-y-2 text-onSurfaceVariant marker:text-slate-400">
+            <li><span class="font-medium text-onSurface">Dados de conta/contato</span>: nome, e-mail, telefone (se fornecidos).</li>
+            <li><span class="font-medium text-onSurface">Dados de uso</span>: logs técnicos (ex.: IP, data/hora, dispositivo/navegador) para segurança e diagnóstico.</li>
+            <li><span class="font-medium text-onSurface">Dados via API oficial</span>: somente os campos necessários para a funcionalidade descrita no Serviço.</li>
+          </ul>
+        </section>
+
+        <!-- Seção 3 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">3</span>
+            Como usamos os dados
+          </h2>
+          <ul class="pl-11 list-disc space-y-2 text-onSurfaceVariant marker:text-slate-400">
+            <li>Fornecer e operar o Serviço.</li>
+            <li>Autenticação, prevenção de fraudes e segurança.</li>
+            <li>Suporte, melhoria de desempenho e correção de erros.</li>
+            <li>Cumprimento de obrigações legais quando aplicável.</li>
+          </ul>
+        </section>
+
+        <!-- Seção 4 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">4</span>
+            Compartilhamento de dados
+          </h2>
+          <div class="pl-11 space-y-3 text-onSurfaceVariant">
+            <p>Não vendemos seus dados. Podemos compartilhar apenas com:</p>
+            <ul class="list-disc pl-5 space-y-2 marker:text-slate-400">
+              <li><span class="font-medium text-onSurface">Provedores de infraestrutura</span> (ex.: hospedagem, banco de dados, e-mail transacional), estritamente para operar o Serviço.</li>
+              <li><span class="font-medium text-onSurface">Autoridades</span>, quando exigido por lei ou ordem válida.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Seção 5 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">5</span>
+            Base legal (LGPD)
+          </h2>
+          <p class="pl-11 text-onSurfaceVariant leading-7">
+            Tratamos dados com base em: execução de contrato/serviço, legítimo interesse (segurança e melhoria),
+            e/ou consentimento quando necessário.
+          </p>
+        </section>
+
+        <!-- Seção 6 (Card de Ação) -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">6</span>
+            Retenção e exclusão
+          </h2>
+          <div class="pl-11 space-y-4 text-onSurfaceVariant">
+            <p>
+              Mantemos dados apenas pelo tempo necessário para a finalidade do Serviço e obrigações legais.
+              Você pode solicitar <span class="font-semibold text-onSurface">acesso, correção ou exclusão</span>.
+            </p>
+
+            <!-- Inner Card (Outlined Variant) -->
+            <div class="rounded-xl border border-outline/30 p-5 bg-slate-50 hover:bg-white transition-colors">
+              <div class="flex items-start gap-4">
+                <div class="p-2 bg-red-100 text-red-700 rounded-lg hidden sm:block">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-onSurface font-semibold mb-1">Solicitação de exclusão de dados</h4>
+                  <p class="text-sm text-onSurfaceVariant leading-relaxed mb-3">
+                    Para exercer seus direitos, envie um e-mail informando o identificador da conta.
+                  </p>
+                  <a href="mailto:administrativo@habitaeng.org?subject=Solicita%C3%A7%C3%A3o%20de%20Exclus%C3%A3o%20de%20Dados" 
+                     class="text-sm font-semibold text-primary hover:text-blue-700 hover:underline inline-flex items-center gap-1">
+                    administrativo@habitaeng.org
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="w-4 h-4">
+                      <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Seção 7 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">7</span>
+            Segurança
+          </h2>
+          <p class="pl-11 text-onSurfaceVariant leading-7">
+            Usamos medidas técnicas e organizacionais para proteger os dados (ex.: controle de acesso, criptografia em trânsito via HTTPS).
+            Nenhum sistema é 100% seguro, mas trabalhamos para reduzir riscos.
+          </p>
+        </section>
+
+        <!-- Seção 8 -->
+        <section class="space-y-4">
+          <h2 class="text-2xl font-semibold text-onSurface flex items-center gap-3">
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-sm font-bold text-slate-600">8</span>
+            Cookies
+          </h2>
+          <p class="pl-11 text-onSurfaceVariant leading-7">
+            Podemos usar cookies estritamente necessários para funcionamento e segurança. Se houver cookies de análise/marketing,
+            eles serão informados e (quando aplicável) condicionados a consentimento.
+          </p>
+        </section>
+
+        <!-- Seção 9 -->
+        <section class="space-y-4 border-t border-slate-100 pt-8">
+          <h2 class="text-lg font-semibold text-onSurface">9) Alterações nesta política</h2>
+          <p class="text-onSurfaceVariant leading-7">
+            Podemos atualizar esta política. Quando houver mudanças relevantes, atualizaremos a data no topo desta página.
+          </p>
+        </section>
+
+        <!-- Termos de Uso -->
+        <section>
+          <h2 id="termos-uso" class="text-3xl font-bold tracking-tight text-onSurface mt-12 mb-4">Termos de Uso</h2>
+          <p class="text-base text-onSurfaceVariant leading-relaxed mb-6">
+            Estes Termos de Uso regem o uso do site HABITA ENG. Ao acessar ou usar o site, você concorda em cumprir estes termos. Caso não concorde, não utilize o site.
+          </p>
+          <ul class="list-disc pl-6 text-onSurfaceVariant mb-6">
+            <li>O conteúdo do site é fornecido "como está" e pode ser alterado sem aviso prévio.</li>
+            <li>Você não pode usar o site para fins ilegais ou não autorizados.</li>
+            <li>O HABITA ENG não se responsabiliza por danos decorrentes do uso do site.</li>
+          </ul>
+        </section>
+
+        <!-- Termos de Privacidade -->
+        <section>
+          <h2 id="termos-privacidade" class="text-3xl font-bold tracking-tight text-onSurface mt-12 mb-4">Termos de Privacidade</h2>
+          <p class="text-base text-onSurfaceVariant leading-relaxed mb-6">
+            A privacidade dos usuários é uma prioridade para o HABITA ENG. Este documento descreve como coletamos, usamos e protegemos suas informações pessoais.
+          </p>
+          <ul class="list-disc pl-6 text-onSurfaceVariant mb-6">
+            <li>Coletamos informações pessoais apenas com o seu consentimento.</li>
+            <li>As informações coletadas são usadas para melhorar nossos serviços.</li>
+            <li>Não compartilhamos suas informações com terceiros sem autorização.</li>
+          </ul>
+        </section>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="mt-16 border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-4xl px-6 py-10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-secondary">
+      <p>© 2026 <span class="font-bold text-onSurface">HABITA ENG</span>. Todos os direitos reservados.</p>
+      <div class="flex gap-6">
+        <a class="hover:text-primary transition-colors" href="mailto:administrativo@habitaeng.org">Contato</a>
+        <a class="hover:text-primary transition-colors" href="https://habitaeng.org.br/#">Website Oficial</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

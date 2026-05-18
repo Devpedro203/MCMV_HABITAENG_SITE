@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habitaeng – Moradia e Dignidade</title>
+  <meta name="description" content="Associação Nacional Minha Casa Própria">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Kaushan+Script&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            script: ['"Kaushan Script"', 'cursive']
+          },
+          colors: {
+            brand: {
+              blue: '#1E3A8A',
+              darkBlue: '#0f172a',
+              yellow: '#FACC15',
+              red: '#DC2626',
+              green: '#16A34A',
+              surface: '#F8FAFC'
+            }
+          },
+          boxShadow: {
+            glow: '0 0 20px rgba(250, 204, 21, 0.6)'
+          },
+          animation: {
+            float: 'float 4s ease-in-out infinite'
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' }
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .bg-instagram {
+      background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    }
+
+    #lgpd-banner {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .translate-y-full-hidden {
+      transform: translateY(150%);
+    }
+
+    @keyframes shimmer {
+      100% {
+        transform: translateX(100%);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-brand-surface text-gray-800 font-sans antialiased overflow-x-hidden flex flex-col min-h-screen">
+
+  <header id="main-header" class="bg-white sticky top-0 z-[60] h-[80px] flex items-center transition-shadow duration-300">
+    <div class="max-w-[1400px] w-full mx-auto px-6 flex items-center justify-between">
+
+      <a href="#" class="flex items-center gap-3">
+        <img src="frontend/assets/img/logo-habitaeng.png" alt="HABITAENG" class="h-10 md:h-12 w-auto object-contain hover:opacity-90 transition">
+      </a>
+
+      <div class="flex items-center gap-8">
+        <nav class="hidden lg:flex items-center gap-8 text-gray-600 font-medium text-sm md:text-base">
+          <a href="#quem-somos" class="hover:text-brand-blue transition-colors">Quem somos</a>
+          <a href="#missao" class="hover:text-brand-blue transition-colors">Missão</a>
+          <a href="#como-funciona" class="hover:text-brand-blue transition-colors">Como funciona</a>
+          <a href="#contato" class="hover:text-brand-blue transition-colors">Contato</a>
+          <a href="termos_uso_privacidade.html#termos-uso" class="hover:text-brand-blue transition-colors">Termos de Uso</a>
+          <a href="termos_uso_privacidade.html#termos-privacidade" class="hover:text-brand-blue transition-colors">Termos de Privacidade</a>
+        </nav>
+
+        <a href="#contato" class="hidden md:inline-flex bg-brand-yellow text-brand-blue font-bold px-8 py-3 rounded-full shadow-md hover:shadow-glow hover:bg-yellow-300 transition-all transform hover:-translate-y-0.5 text-sm md:text-base whitespace-nowrap items-center gap-2">
+          Quero participar
+        </a>
+
+        <button id="mobile-menu-btn" class="lg:hidden text-brand-blue p-2 focus:outline-none">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-white border-b border-gray-100 shadow-xl p-6 flex-col gap-4 lg:hidden">
+      <a href="#quem-somos" class="text-lg font-medium text-gray-700 py-2 border-b border-gray-50">Quem somos</a>
+      <a href="#missao" class="text-lg font-medium text-gray-700 py-2 border-b border-gray-50">Missão</a>
+      <a href="#como-funciona" class="text-lg font-medium text-gray-700 py-2 border-b border-gray-50">Como funciona</a>
+      <a href="#contato" class="text-lg font-medium text-gray-700 py-2 mb-4">Contato</a>
+      <a href="#contato" class="bg-brand-yellow text-brand-blue font-bold py-3 rounded-full text-center shadow-md">Quero participar</a>
+    </div>
+  </header>
+
+  <script>
+    const btnMobile = document.getElementById('mobile-menu-btn');
+    const menuMobile = document.getElementById('mobile-menu');
+
+    if (btnMobile && menuMobile) {
+      btnMobile.addEventListener('click', () => {
+        menuMobile.classList.toggle('hidden');
+        menuMobile.classList.toggle('flex');
+      });
+    }
+
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealOnScroll = () => {
+      const windowHeight = window.innerHeight;
+      const elementVisible = 100;
+
+      revealElements.forEach((reveal) => {
+        const elementTop = reveal.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveal.classList.add('active');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+    const header = document.getElementById('main-header');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.classList.add('shadow-md');
+      } else {
+        header.classList.remove('shadow-md');
+      }
+    });
+
+    const lgpdBanner = document.getElementById('lgpd-banner');
+    const btnAccept = document.getElementById('btn-accept-lgpd');
+    const btnReject = document.getElementById('btn-reject-lgpd');
+
+    function checkLgpdConsent() {
+      if (!localStorage.getItem('habitaeng-lgpd-consent')) {
+        setTimeout(() => {
+          lgpdBanner.classList.remove('translate-y-full-hidden');
+        }, 1000);
+      }
+    }
+
+    if (btnAccept) {
+      btnAccept.addEventListener('click', () => {
+        localStorage.setItem('habitaeng-lgpd-consent', 'accepted');
+        lgpdBanner.classList.add('translate-y-full-hidden');
+      });
+    }
+
+    if (btnReject) {
+      btnReject.addEventListener('click', () => {
+        localStorage.setItem('habitaeng-lgpd-consent', 'rejected');
+        lgpdBanner.classList.add('translate-y-full-hidden');
+      });
+    }
+
+    checkLgpdConsent();
+  </script>
+
+  <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
